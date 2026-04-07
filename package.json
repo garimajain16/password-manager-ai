@@ -1,0 +1,36 @@
+{
+  "name": "password-manager-ai",
+  "version": "2.0.0",
+  "description": "A comprehensive, full-stack password manager with AI-powered features, advanced security, and a beautiful responsive UI",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "password-manager",
+    "security",
+    "encryption",
+    "react",
+    "nodejs",
+    "mongodb",
+    "ai-powered"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^7.6.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "node-fetch": "^2.7.0"
+  }
+}
